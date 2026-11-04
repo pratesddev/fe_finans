@@ -1,10 +1,6 @@
-<div align="center">
-
 # Finans
 
 **Landing page responsiva para apresentar uma ferramenta de organização financeira pessoal.**
-
-</div>
 
 ---
 
@@ -69,7 +65,7 @@ Licença não definida. Este projeto não possui um arquivo de licença configur
 
 ## 👤 Autor
 
-**Diego Prates**
+Diego Prates
 
 - GitHub: [@pratesddev](https://github.com/pratesddev)
 - LinkedIn: [Diego Prates](https://linkedin.com/in/prates-diego)
