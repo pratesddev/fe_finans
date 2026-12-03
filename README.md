@@ -2,7 +2,7 @@
 
 **Landing page responsiva para apresentar uma ferramenta de organização financeira pessoal.**
 
-![Ver demonstração](https://pratesddev.github.io/fe_finans/)
+[Ver demonstração](https://pratesddev.github.io/fe_finans/)
 
 ---
 
